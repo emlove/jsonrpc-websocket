@@ -22,7 +22,7 @@ setup(
     install_requires=[
         'jsonrpc-base>=2.1.0',
         'aiohttp>=3.0.0',
-        'async-timeout>=4.0.0',
+        'async-timeout>=4.0.0; python_version < "3.11"',
         'multidict>=4.5',
     ],
     classifiers=[
