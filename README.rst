@@ -157,6 +157,10 @@ Install the Python tox package and run ``tox``, it'll test this package with var
 
 Changelog
 ---------
+4.1.1 (2026-12-23)
+~~~~~~~~~~~~~~~~~~
+- Only require async-timeout on Python < 3.11. `(#26) <https://github.com/emlove/jsonrpc-websocket/pull/26>`_ `@Lamarqe <https://github.com/Lamarqe>`_
+
 4.1.0 (2026-10-23)
 ~~~~~~~~~~~~~~~~~~
 - release pending messages when read loop ends unexpectedly. `(#25) <https://github.com/emlove/jsonrpc-websocket/pull/25>`_ `@Lamarqe <https://github.com/Lamarqe>`_
